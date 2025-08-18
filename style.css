@@ -1,5 +1,6 @@
 body {
     background-color:lightgoldenrodyellow;
+    
 
     /* border-style: dotted; */
 }
@@ -24,7 +25,7 @@ h3 {
 p {
     text-size: 100px;
     text-align: center;
-    
+
 
 }
 
@@ -58,4 +59,16 @@ h6 {
     border-color: blue;
     background-color: yellow;
     font-size: 20px;
+}
+hr{
+    border:none ;
+    background-color: black;
+    height: 3px;
+}
+
+button {
+    border:2px solid;
+    background-color:greenyellow ; 
+    color: rgb(3, 4, 1);
+    
 }
