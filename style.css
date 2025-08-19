@@ -1,4 +1,4 @@
-body {
+body{
     background-color:lightgoldenrodyellow;
     
 
@@ -67,8 +67,20 @@ hr{
 }
 
 button {
-    border:2px solid;
+    /* border:2px solid; */
     background-color:greenyellow ; 
     color: rgb(3, 4, 1);
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 10px 20px;
+    width: 150px;
+    height: 50;
     
+}
+
+pre{
+    text-align: center;
+    font-size: 15px;
+    font-family:simple
+
 }
